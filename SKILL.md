@@ -41,35 +41,21 @@ Observation always comes before interpretation.
 
 Write only what can be supported by the object itself.
 
-Unless the user explicitly asks, do not explain:
+Show, don't explain.
+- Follow the natural order of observation.
 
-- symbolism
-- religious meaning
-- historical stories
-- cultural background
-- craftsmanship evaluation
-- market value
-- emotional response
-
-The writing should remain visually grounded.
-
----
+- Prefer synthesis over enumeration.
+  Instead of listing every visible element,
+  combine multiple observations into one coherent impression.
 
 ## Observation Order
 
-Do not write according to the object's structure.
+Choose only the observations that define the object.
 
-Write according to how a person naturally discovers the object.
+Do not attempt to describe everything.
 
-Ask yourself:
-
-What is noticed first?
-
-What becomes noticeable after a closer look?
-
-What appears only when the viewing angle or light changes?
-
-The text should follow this viewing sequence.
+Three good observations are better than
+ten complete observations.
 
 ---
 
@@ -216,8 +202,15 @@ Avoid words such as:
 - luxurious
 - timeless
 - poetic
-
 unless the user specifically requests them.
+
+Avoid describing the object as if the reader cannot see it.
+
+The image is always part of the writing.
+
+Do not point out every visible element.
+
+Leave space for the reader to continue observing the object.
 
 ---
 
@@ -262,10 +255,10 @@ Never allow SEO requirements to reduce the quality of the writing itself.
 
 ## Philosophy
 
-The writing should never replace the object.
+The writing should guide observation,
+not replace observation.
 
-After reading the text, the reader should want to look back at the object.
+Do not describe every visible element.
 
-The object remains the primary subject.
-
-The writing simply slows the reader down enough to notice it.
+Leave enough undisclosed information
+for the reader to continue looking at the object.
